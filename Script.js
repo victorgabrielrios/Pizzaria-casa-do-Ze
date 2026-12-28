@@ -1,6 +1,6 @@
 // Troque pelo número da pizzaria: 55 + DDD + número, só dígitos.
 // Vazio = o WhatsApp abre e você escolhe o contato (bom para demonstrar).
-const WHATSAPP = "+55 22 99889-8960";
+const WHATSAPP = "55 22 99889-8960";
 
 // Sabores e preços de exemplo
 const MENU = {
